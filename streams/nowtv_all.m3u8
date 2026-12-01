@@ -1,8 +1,8 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=950000,CODECS="",RESOLUTION=1280x720
-https://nowtv-live-ad.ercdn.net/nowtv/nowtv_720p.m3u8?e=1796131150&st=Pry6844QAmp65BVsDD3hcQ
+https://nowtv-live-ad.ercdn.net/nowtv/nowtv_720p.m3u8?e=1796176950&st=XoBgiWu2-na4pH_ThJ2_XA
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=700000,CODECS="",RESOLUTION=854x480
-https://nowtv-live-ad.ercdn.net/nowtv/nowtv_480p.m3u8?e=1796131150&st=Pry6844QAmp65BVsDD3hcQ
+https://nowtv-live-ad.ercdn.net/nowtv/nowtv_480p.m3u8?e=1796176950&st=XoBgiWu2-na4pH_ThJ2_XA
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=500000,CODECS="",RESOLUTION=640x360
-https://nowtv-live-ad.ercdn.net/nowtv/nowtv_360p.m3u8?e=1796131150&st=Pry6844QAmp65BVsDD3hcQ
+https://nowtv-live-ad.ercdn.net/nowtv/nowtv_360p.m3u8?e=1796176950&st=XoBgiWu2-na4pH_ThJ2_XA
