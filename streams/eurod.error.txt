@@ -1,4 +1,4 @@
 Kanal: Euro D
 URL: https://www.eurod.com.tr/canli-yayin
 Status: M3U8 tapilmadi
-Vaxt: 2026-12-11 16:04:50 UTC
+Vaxt: 2026-12-12 08:05:41 UTC
