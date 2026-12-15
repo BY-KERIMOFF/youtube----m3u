@@ -1,4 +1,0 @@
-Kanal: Teve2
-URL: https://www.teve2.com.tr/canli-yayin
-Status: M3U8 tapilmadi
-Vaxt: 2026-12-14 17:28:42 UTC

@@ -21,6 +21,9 @@ https://raw.githubusercontent.com/BY-KERIMOFF/youtube----m3u/main/streams/kanald
 # Kanal D - BUTUN KEYFIYYETLER
 https://raw.githubusercontent.com/BY-KERIMOFF/youtube----m3u/main/streams/kanald_all.m3u8
 
+# Teve2
+https://raw.githubusercontent.com/BY-KERIMOFF/youtube----m3u/main/streams/teve2.m3u
+
 # Star TV
 https://raw.githubusercontent.com/BY-KERIMOFF/youtube----m3u/main/streams/startv.m3u
 
