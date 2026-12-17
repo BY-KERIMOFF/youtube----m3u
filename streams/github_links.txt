@@ -29,4 +29,6 @@ https://raw.githubusercontent.com/BY-KERIMOFF/youtube----m3u/main/streams/startv
 
 # Eurostar TV
 https://raw.githubusercontent.com/BY-KERIMOFF/youtube----m3u/main/streams/eurostar.m3u
+# Eurostar TV - BUTUN KEYFIYYETLER
+https://raw.githubusercontent.com/BY-KERIMOFF/youtube----m3u/main/streams/eurostar_all.m3u8
 
