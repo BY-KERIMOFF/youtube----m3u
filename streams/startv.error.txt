@@ -1,0 +1,4 @@
+Kanal: Star TV
+URL: https://www.startv.com.tr/canli-yayin
+Status: M3U8 tapilmadi
+Vaxt: 2026-12-20 00:25:27 UTC
