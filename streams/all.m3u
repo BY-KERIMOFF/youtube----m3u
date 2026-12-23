@@ -1,17 +1,17 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="showtv" tvg-name="Show TV" group-title="Turkiye",Show TV
-https://ciner-erstreamer-live.ercdn.net/hls/showtv/index.m3u8?e=1798032942
+https://ciner-erstreamer-live.ercdn.net/hls/showtv/index.m3u8?e=1798057848
 #EXTINF:-1 tvg-id="showturk" tvg-name="ShowTurk" group-title="Turkiye",ShowTurk
-https://ciner.daioncdn.net/showturk/showturk_1080p.m3u8?ex=0&sid=90y73ehka0wd&app=3a516c79-a14a-4585-9204-9080fb8ecb61&ce=2
+https://ciner.daioncdn.net/showturk/showturk_1080p.m3u8?ex=0&sid=90z85slc6596&app=3a516c79-a14a-4585-9204-9080fb8ecb61&ce=2
 #EXTINF:-1 tvg-id="nowtv" tvg-name="NOW TV" group-title="Turkiye",NOW TV
-https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=3qCDq8_9-S7l7EYwhC8xnQ&e=1798036759
+https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=WKGTG6gG3s4_Oxojz8j0DA&e=1798061578
 #EXTINF:-1 tvg-id="tv8" tvg-name="TV8" group-title="Turkiye",TV8
-https://tv8.daioncdn.net/tv8/tv8_1080p.m3u8?&sid=90y7ayvjvim1&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
+https://tv8.daioncdn.net/tv8/tv8_1080p.m3u8?&sid=90z8db4ufdi5&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
 #EXTINF:-1 tvg-id="kanald" tvg-name="Kanal D" group-title="Turkiye",Kanal D
 https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 #EXTINF:-1 tvg-id="teve2" tvg-name="Teve2" group-title="Turkiye",Teve2
-https://demiroren.daioncdn.net/teve2/teve2_480p.m3u8?&sid=90y7kxmgw8fk&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd&ce=3
+https://demiroren.daioncdn.net/teve2/teve2_480p.m3u8?&sid=90z8nlfnyeys&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd&ce=3
 #EXTINF:-1 tvg-id="startv" tvg-name="Star TV" group-title="Turkiye",Star TV
-https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=90y7ngjem67n&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
+https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ppid=2bf6cefaf88fb92cefb34cfd6e370db9&dfp_paln=AQzzBGQEHbQnQ0rh6nLbtMCQn4JjQnj1ZM4UHTZClc3eeiF81-H2Yt6UyIZDorFJQ_lp7n8uWUYglL48ujJQl6ksqTS2XqEwzfP1UyIRaal4hg7203olt_ZNWlMrUfr9urhOYIRJjntguruVNfsjYr_c2b6tL5zKxfyxmJQX3cjzg37YKIFLiNKhIJPw4h-w-XD1fT9PwORyQjg7eYASLhqoGYajehtvgfrIKafgqcoWzTv50mFMSb5sHJ217ymyLu1V7VvYS0OiaMWlyMHe91I50PYgkiqme-zmHWo8O4QIrwU2pun6UherWaKVvIlnWjGOPDp9G7kp7yGrNw8zH4OQX_S_5hakkkLqsLufuxxtO5kPUcY3lbNsV-vP1MOIpbjtvxj8YlBETvcHGTxIkUxrM8xVfhXesscMwI6LmL0T2Qn-CtooQPpRo-FwCKRezCdwWsEBU--U76mqVHHLgMtYbcdJTxcUFhZ5GxQU3PMeo6bex65499NHvzzzC3Acs7cFs_SNlt-aOFOzr4adH-eIuKYdL0uBq5VfUCyvkn4v09g6BYmAA347L52NaceX1-KfH3il0XTDGt14ZYrfN0KteIdeCCWpw_VUbk5UoV3aE-K4c-DnsS3gTJ3W0hAeVnrEJuE-tBd2chV4fWSAajzIlumhAaVPbEpmUbINF_B5bG9-HmtyUrZTm-DhdBKGUDX_i_y2auOWEpuYtkUbwZDrTrhWwEYQ5_rWQN4sKStIUNbs90OjRVKeXtKqCgmFU_9qgGdrp-zk51gzLCZ8fqk5ShNLh_fd65zdB8cuEC0sL-oj6-Dm5VoSWqFLKiiwPWVLOrv5tMbO_OfOazIJJJU0CFC_n1Re9Nq02FdGulFi9R5kAJhBWU-HeAlu9iK8KPiXJ4cTZ4Mq1zWwmr_8guVhewV2Vw5QVzBksgL7oYuSR_EIzKD6WW6cQZMg5rHV7u6-Tnh3zdfCEcbAV1sEC3hmmRMKidDbtVHfRhdb9s2ZpfIB0IWsK6ifJSE4bbxujBMRUXNJJYs_yV6mzHolRlKuDe_byzXEKrec-QMIsYkIOi_7TXS1ZO18KSghhgTMkpHzy3dIm9-WJ4GzJ3PsBp6ruaLUE1AP0O7MzZB23B58Q-4XSGVd-SfxrJrO8DvBFfcGZexjl7ZAfyIEUbliSgLNG1qcZ7Hftr1dCJolhsZf1lQLK3wAzco6QMM5oeky5SZOpTkJg6nDA55o4aZZCYwk0hvkR_QnquqzcyTEKiW_K2xfQ1Qe8HFuxFMIV6pbQJXT5WbVe-7qfYBWxBckJUDmF43I-6hcwat6wEbphRKecR3ONVzpSbS8wVwlvPCilGqSMfR77Iguzf57TJcmUDnXU0W-5Dd28gnwWKcmhgZqTao1_0_1lqZHe4tJPq0rMT3cV6IIg1PJ1WawbTfrIGkuAG8jVKkcLVhJeZ4OALcfAmrbDgjQomWl_qX6m1mAByyw3x6l6t5RIoGiYTcDUAoPVCDr5W9v_tj2BMqBL8tY
 #EXTINF:-1 tvg-id="eurostar" tvg-name="Eurostar TV" group-title="Turkiye",Eurostar TV
-https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live/playlist.m3u8?st=0yJIVkIPL3x_iKlgn5mV6g&e=1798109197
+https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live/playlist.m3u8?st=7ocxA17ognv5nnx8Ml2Wbw&e=1798134132
