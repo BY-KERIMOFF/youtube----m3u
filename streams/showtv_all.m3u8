@@ -1,0 +1,8 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=3278644,CODECS="",RESOLUTION=1920x1080
+https://ciner-erstreamer-live.ercdn.net/hls/showtv/index1080p.m3u8
+#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=1478644,CODECS="",RESOLUTION=1280x720
+https://ciner-erstreamer-live.ercdn.net/hls/showtv/index720p.m3u8
+#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=778644,CODECS="",RESOLUTION=640x360
+https://ciner-erstreamer-live.ercdn.net/hls/showtv/index360p.m3u8
