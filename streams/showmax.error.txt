@@ -1,4 +1,4 @@
 Kanal: Showmax
 URL: https://www.showmax.com.tr/
 Status: M3U8 tapilmadi
-Vaxt: 2026-12-27 07:57:27 UTC
+Vaxt: 2026-12-27 15:07:19 UTC
