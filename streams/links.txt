@@ -1,24 +1,24 @@
 # Show TV
-https://ciner.daioncdn.net/showtv/showtv_1080p.m3u8?ex=1664766175&st=RBzhSuGauna0OGld-DJUVA&tv=1&sid=91g10a1fcfi0&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558&ce=3
+https://ciner.daioncdn.net/showtv/showtv_1080p.m3u8?ex=1664766175&st=RBzhSuGauna0OGld-DJUVA&tv=1&sid=91hlia8l8caf&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558&ce=3
 
 # ShowTurk
-https://ciner.daioncdn.net/showturk/showturk_1080p.m3u8?ex=0&sid=91g12rnx6ujf&app=3a516c79-a14a-4585-9204-9080fb8ecb61&ce=2
+https://ciner.daioncdn.net/showturk/showturk_1080p.m3u8?ex=0&sid=91hlksxg0mhz&app=3a516c79-a14a-4585-9204-9080fb8ecb61&ce=2
 
 # NOW TV
-https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=PiSQz3F5agO4xVgLI4jnpw&e=1798468604
+https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=teAkomGaqG2Q_ZvvFBzzIQ&e=1798506376
 
 # TV8
-https://tv8.daioncdn.net/tv8/tv8_1080p.m3u8?&sid=91g1adp7zj1d&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
+https://tv8.daioncdn.net/tv8/tv8_1080p.m3u8?&sid=91hlshax27cx&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
 
 # Kanal D
 https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 
 # Teve2
-https://demiroren.daioncdn.net/teve2/teve2_480p.m3u8?&sid=91g1kf7d2e81&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd&ce=3
+https://demiroren.daioncdn.net/teve2/teve2_480p.m3u8?&sid=91hm2tls16fn&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd&ce=3
 
 # Star TV
-https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=91g1mz033cnp&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
+https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ppid=2bfc8f0332099e159676ac0c7155dacd&dfp_paln=AQzzBGQEaXIzQFK4tqWFpTcKdaa5sy5737ZaqgqaWPuNGSc43Ekl1YuDf2_IzU42wEPPc-EGD_F8Y_MlKujcBluhQfJOqNAKlDi0FBFmwco8S0xFxfGRXNjBEqvURrIVaZMFNzOgbzFOZYp2Ib0-o1KN9UAPVirseyMTL3DoPe7WILRlrTrLHbuCuYZZ6qD_j-f_qJQ0MDuguXZN0-TbN4h6ZsCecKzmqxrVs98VbfzMrCaYw0YRr_v2b2o5QqxhK9-swJV79aP0oTPGSPadsPgCf14TMUz_JGHqQOipbrlsNkqZ5kwDkgGZYTTU_rIvUKOb-LoTqjVDPTs_vlnUv9AjZRS94pi27ZGQYM43vFyxnSvgsBYzhnAQDBb6BQ-5lzcyP84N3gaLda3WHxtz1_zUo-N6XD8bNvga8yCoJlWVhRXLradXHzDn8ZyBeP2mTXV14QwOURRct7jE5fXLzrfhzNt3KqxmdASzoDikPYnBG5PuI8fsU5_ACUFke0eJEsRwop9lrlaUifEv7xIb7OpA4fIclhPfPpnt-SEFDByUuwlVjoM5bee63W2tLqE5mYLNmnBydqtQUQMVbB8yvi670PC_Kkk_MgIe9D4nWAL_saQFBPQpYvrwFR8TYxSrgk9uwbz40A3DxvP37pQxkttM_8BPd8-WIIMp_FxDgPz0D97xtRGcoAeKvlRt1YUKqpVmFl0MYdAPSfUKDeKHpEOOpzca9jhZGE1GtGiabzr0dP27bWS1u3Y_MPL9ysVvi1StrpbU0_C-EX_72XP423tQRTXJdbPP4IrJQMsCqvMLxlrruKIXrgiZElku4gezsCFIcGO2v9aUJ9po8Mc8ZEnOKpH7_vYwpX7vWPJNsXdzU2O8tJAwmaG02qlgArRZoFI0GahQ5w-Nbw2MCBWXAqLjkn7GnvczyVMLE4jJK4AoiEyYdU0qyteUaIaSwPicc4NPaj82oknP72l-vMvGVObPy0nGqzOy339q1MUHAhxv-0lkJGmZAgghV94Zp79r72BnhpyWaKvNaHn-NtgzMZyYrIDEzPDKwdIEa1fpYgL_Azk5DUH0_Dv7u3ae3NsedhJd1sD4JOk-E0KvVJpXUlciV8C_SReZbzWU_MMz5FRGu8QTkl5UZzMokJCIJfnYrgR2tElUOCtRvxNDDCh6j3G5QaCY6sUBMpP3BQk-RqLum1Bf3J-kZUdxGv0h_QdEbRdCJsdm_rvWRYhMK7Fjl4cMFPs5T8RbDlLP73cu1wwcg-cL9ArYCLlYfWUSdE2xv7G5lCpXC_tqkJ9Z99OvQfPzAzWpsMwL_HDvi2jPbTsGQZ1Y2qBfXPLW6mss3euv2L6OAOhWGYgsogpOiFPndmfeHJkjAEVs09pSKQMiuoEu5AkPlt1PX-OPBHHfN--eqmUPN8GTvWd6UyMeYusT0UwN9uW3MlMVUQMBzPbqZlz1m7ToupH91MgS8hvUxCFfduGnMzMYoeKbpA..
 
 # Eurostar TV
-https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live/playlist.m3u8?st=VidNeNxGM07kiirl_H_ZDw&e=1798541001
+https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live/playlist.m3u8?st=ndohn8vgmpD3ZEA8iB6cLg&e=1798579011
 
